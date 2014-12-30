@@ -1,6 +1,6 @@
 
 ## Route Descriptions ##
-Route Descriptions are a format for describing a URL or path-location on which you would like a particular bit of code to run.  They are used by the [Application](Application) class's `route` method.
+Route Descriptions are a format for describing a URL or path-location on which you would like a particular bit of code to run.  They are used by the [[Application|Application-Class]] class's `route` method.
 
 ---
 
@@ -28,9 +28,9 @@ For example, the route ` *.html ` would match any top-level URL with an extensio
 ---
   
 #### Parametric Definitions ####
-Tannus routes allow _" parameters "_ to be requested in the route-description, which are then defined by the URL and passed to the [Page](Page).  They are defined as follows:  
+Tannus routes allow _" parameters "_ to be requested in the route-description, which are then defined by the URL and passed to the [[Page|Page-Class]].  They are defined as follows:  
 
-+ ` :filename ` - matches any URL with no directory-name.  Will also define the parameter `"filename"` and make it available to the [Page](Page).  For instance, said route would match ` "index.html" `, or ` "fewp-dewp.css" `.  It doesn't care what the value is at all, it's simply there to collect it.  Once "matched", one could access the ` filename ` parameter with ` this.parameters.get( "filename" ) `.
++ ` :filename ` - matches any URL with no directory-name.  Will also define the parameter `"filename"` and make it available to the [[Page|Page-Class]].  For instance, said route would match ` "index.html" `, or ` "fewp-dewp.css" `.  It doesn't care what the value is at all, it's simply there to collect it.  Once "matched", one could access the ` filename ` parameter with ` this.parameters.get( "filename" ) `.
 
 + ` :dir/index.html ` - matches any URL with _any_ directory-name, and base-name of  ` "index.html" `, while also defining ` 'dir' ` as a page-parameter.
 
