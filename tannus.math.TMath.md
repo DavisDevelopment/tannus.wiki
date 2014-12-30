@@ -6,6 +6,16 @@
 
 ---
 
+### Class Fields
+
+##### `static inline var INT_MAX : Int = 2147483647`
+> Highest integer-value allowed in the ECMAScript spec
+
+##### `static inline var INT_MIN : Int = -2147483648`
+> Lowest integer-value allowed in the ECMAScript spec
+
+---
+
 ### Class Methods ###
 
 ##### `static function toRadians(degrees : Float):Float` #####
