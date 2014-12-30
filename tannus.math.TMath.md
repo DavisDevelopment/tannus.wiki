@@ -22,4 +22,16 @@
 ##### `static function min(a:Float, b:Float):Float` #####
 > Returns the lesser of `a` and `b` (`if (a < b) a else b`)
 
-##### `static function 
+##### `static function average(nums : Array<Int>):Float` #####
+##### `static function average(nums : Array<Float>):Float` #####
+> Returns the average of all `nums`
+
+##### `static function clamp(value:Int, min:Int, max:Int):Int` #####
+##### `static function clamp(value:Float, min:Float, max:Float):Float` #####
+> if `value` < `min`, returns `min`  
+> if `value` > `max`, returns `max`  
+
+##### `static function sign(num : Float):Int` #####
+> if `num`  > `0`, returns  `1`  
+> if `num`  < `0`, returns `-1`  
+> if `num` == `0`, returns  `0`
