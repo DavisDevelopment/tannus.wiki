@@ -1,0 +1,25 @@
+
+## `class tannus.math.TMath` ##
+> A set of numerical utility functions, most of which are `inline`d to minimize run-time function-calls when number-crunching.
+
+##### _[View Source](http://github.com/DavisDevelopment/tannus/blob/master/tannus/math/TMath.hx)_ #####
+
+---
+
+### Class Methods ###
+
+##### `static function toRadians(degrees : Float):Float` #####
+> Converts from degrees to radians
+
+##### `static function toDegrees(radians : Float):Float` #####
+> Converts from radians to degrees
+
+##### `static function max(a:Int, b:Int):Int` #####
+##### `static function max(a:Float, b:Float):Float` #####
+> Returns the greater of `a` and `b` (`if (a > b) a else b`)
+
+##### `static function min(a:Int, b:Int):Int` #####
+##### `static function min(a:Float, b:Float):Float` #####
+> Returns the lesser of `a` and `b` (`if (a < b) a else b`)
+
+##### `static function 
