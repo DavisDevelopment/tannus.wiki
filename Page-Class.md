@@ -3,7 +3,7 @@
 > of any/all Page-Controllers in a given application.
 
 ###### [*View Source*](https://github.com/DavisDevelopment/tannus/blob/master/tannus/core/Page.hx) ######
-###### [*About Pages*](Pages) ######
+###### *[[About Pages | Pages]]* ######
 
 ---
 
