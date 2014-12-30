@@ -1,7 +1,8 @@
-##### See Also: [Page Class](Page Class) #####
+##### See Also: [[about-pages | Pages]] #####
 
 ## Pages ##
-`Page`s are, effectively, controller-classes which are associated with [Route Objects](Route Descriptions), and are instantiated when that route is "taken".  For instance, if I, in my main [Application](Application Class), write:
+`Page`s are, effectively, controller-classes which are associated with [[route descriptions | Route-Descriptions]], and are instantiated when that route is "taken".  For instance, if I, in my main 
+[[Application | tannus.Application]], write:
 
 ###### _* MyApp.hx *_ ######
 ```haxe
@@ -37,4 +38,4 @@ class Home extends tannus.core.Page {
 Upon the invocation of `MyApp`'s `start` method, you will be able to see ` "I have been instantiated! :D" ` printed to the console.
 
 ### What Sorcery is This? ###
-When you called your [Application](Application Class)'s `route` method, you gave it a [route-description string](Route Descriptions), and a `Page` class to associate with the created `Route` Object.  When the Application was _"started"_, it invoked it's routing system and for every `Route` that accurately described the current URL, it created a new instance of the `Page` class associated with that `Route`.  In the case described above, the only route we defined referenced the `Home` class, and would match _**any URL**_, so no matter what, our `Home` class gets instantiated.
+When you called your [[Application | tannus.Application]]'s `route` method, you gave it a [[route-description string | Route-Descriptions]], and a `Page` class to associate with the created `Route` Object.  When the Application was _"started"_, it invoked it's routing system and for every `Route` that accurately described the current URL, it created a new instance of the `Page` class associated with that `Route`.  In the case described above, the only route we defined referenced the `Home` class, and would match _**any URL**_, so no matter what, our `Home` class gets instantiated.
