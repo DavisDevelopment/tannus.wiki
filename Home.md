@@ -2,7 +2,8 @@
 ---
 Tannus is a Web Developer's toolbelt made out of Haxe code, supercharged with useful features and classes
 for many types of projects.  With tools like
-* [Multi-Page Code-Delegation](https://github.com/DavisDevelopment/tannus#the-inspiration)
+* [[Multi-Page Code-Delegation | Multi-Page-Code-Delegation]]
+* [[URL-Pattern Description | Route-Descriptions]]
 * [Object-Pattern Description](https://github.com/DavisDevelopment/ORegEx#regular-expressions-for-objects)
 * [Pointers](https://twitter.com/ProgrammerRyan/status/545608200096329728) Much like those found in languages like C++ or PHP
 * Colors and Color-Manipulation
