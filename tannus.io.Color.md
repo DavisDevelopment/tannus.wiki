@@ -1,7 +1,7 @@
 
 ## `class tannus.io.Color` ##
 > General-Use RGBA Color Object.
-> **Warning:** this class is abstract, meaning that none of it's fields or methods are actually there at runtime.
+> **Warning:** This class is abstract, meaning that none of it's fields or methods are actually there at runtime.
 > You cannot access them dynamically.
 
 ##### _[View Source](https://github.com/DavisDevelopment/tannus/blob/master/tannus/io/Color.hx)_ #####
